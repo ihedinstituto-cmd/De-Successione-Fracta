@@ -9,6 +9,17 @@
 
 ---
 
+## Contenido de referencia
+
+- [PRESENTACION.md](PRESENTACION.md) — resumen de la obra y su tesis central.
+- [INDICE.md](INDICE.md) — índice de capítulos del aparato crítico.
+- [REGISTRO_PROPIEDAD_INTELECTUAL.md](REGISTRO_PROPIEDAD_INTELECTUAL.md) — constancia de registro en el RPI.
+- [ESTADO_PROYECTO.md](ESTADO_PROYECTO.md) — hitos generales del proyecto.
+
+Todo el contenido de capítulo (transcripciones, fichas de archivo, correspondencia archivística, extracciones probatorias) está restringido y disponible únicamente previa solicitud.
+
+---
+
 ## Descripción
 
 *De Successione Fracta* (DSF) es el acompañamiento académico de [*La Sucesión Rota*](https://www.instituto-ihed.es) (LSR): contiene el aparato crítico completo, el corpus documental y el catálogo prosopográfico de los actores implicados en la manipulación del testamento de Carlos II de España (1700).
